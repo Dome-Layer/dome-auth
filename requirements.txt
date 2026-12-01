@@ -107,7 +107,7 @@ storage3==2.31.0
     # via supabase
 strenum==0.4.15
     # via supabase-functions
-structlog==24.4.0
+structlog==26.1.0
     # via
     #   -r requirements.in
     #   dome-core
